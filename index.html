@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Intro Screen -->
+    <div class="intro-screen" id="intro">
+        <h1 id="introText"></h1>
+        <button id="startBtn">🚀 Start the Quiz</button>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div class="quiz-container" id="quiz" style="display:none;">
+        <div class="quiz-header">
+            <h1>🎯 Fun Quiz Challenge</h1>
+            <div id="timer">⏳ 15</div>
+            <h2 id="question">Question text</h2>
+            <ul id="options"></ul>
+            <input type="text" id="fillBlank" placeholder="Type your answer here..." style="display:none;">
+        </div>
+        <button id="submit">Submit</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
